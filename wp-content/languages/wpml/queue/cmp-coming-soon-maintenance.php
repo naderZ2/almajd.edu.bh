@@ -1,0 +1,2 @@
+<?php
+return ['items'=>['CMP Settings'=>['urls'=>[],'names'=>[],'cmp'=>['cmp-coming-soon-maintenance',1]],'Coming Soon Mode:'=>['urls'=>[],'names'=>[],'cmp'=>['cmp-coming-soon-maintenance',1]],'CMP Basic Settings'=>['urls'=>[],'names'=>[],'cmp'=>['cmp-coming-soon-maintenance',1]],'CMP Advanced Settings'=>['urls'=>[],'names'=>[],'cmp'=>['cmp-coming-soon-maintenance',1]],'CMP Preview'=>['urls'=>[],'names'=>[],'cmp'=>['cmp-coming-soon-maintenance',1]],'CMP - Coming Soon & Maintenance'=>['urls'=>[],'names'=>[],'cmp'=>['cmp-coming-soon-maintenance',1]]]];

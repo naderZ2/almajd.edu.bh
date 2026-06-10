@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Sitemap: https://almajd.edu.bh/sitemap.xml
+Sitemap:https://almajd.edu.bh/sitemap.xml
+Sitemap:https://almajd.edu.bh/sitemap-1.xml
+Sitemap:https://almajd.edu.bh/sitemap-2.xml
+Sitemap:https://almajd.edu.bh/sitemap-3.xml
+Sitemap:https://almajd.edu.bh/sitemap-4.xml
+Sitemap:https://almajd.edu.bh/sitemap-5.xml
+Sitemap:https://almajd.edu.bh/sitemap-6.xml
+Sitemap:https://almajd.edu.bh/sitemap-7.xml
+Sitemap:https://almajd.edu.bh/sitemap-8.xml
+Sitemap:https://almajd.edu.bh/sitemap-9.xml
+Sitemap:https://almajd.edu.bh/sitemap-10.xml
+Sitemap:https://almajd.edu.bh/sitemap-11.xml
+Sitemap:https://almajd.edu.bh/sitemap-12.xml
+Sitemap:https://almajd.edu.bh/sitemap-13.xml
+Sitemap:https://almajd.edu.bh/sitemap-14.xml
+Sitemap:https://almajd.edu.bh/sitemap-15.xml
+Sitemap:https://almajd.edu.bh/sitemap-16.xml
+Sitemap:https://almajd.edu.bh/sitemap-17.xml
+Sitemap:https://almajd.edu.bh/sitemap-18.xml
